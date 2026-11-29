@@ -1,23 +1,37 @@
 {
   "author": "Raxvis",
   "browserslist": {
-    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"],
-    "production": [">0.2%", "not dead", "not op_mini all"]
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ],
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ]
   },
   "bugs": {
     "url": "https://github.com/Raxvis/simple-icon-generator/issues"
   },
   "description": "Simple Icon Generator is a simple icon generator that generates simple icons for your use",
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.3",
+    "@vitejs/plugin-react": "^4.7.0",
     "gh-pages": "6.2.0",
     "js-base64": "3.7.7",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "vite": "^5.4.14"
+    "vite": "^6.4.6"
   },
   "homepage": "https://raxvis.github.io/simple-icon-generator/",
-  "keywords": ["Icon", "Generator", "Simple", "Generator", "SIG"],
+  "keywords": [
+    "Icon",
+    "Generator",
+    "Simple",
+    "Generator",
+    "SIG"
+  ],
   "license": "MIT",
   "name": "simple-icon-generator",
   "repository": {
